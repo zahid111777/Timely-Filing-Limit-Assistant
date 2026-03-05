@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Timely Filing Limit Assistant
 
 A web-based application that helps users quickly find timely filing limits for insurance claims. The assistant uses AI-powered search and LangChain to provide accurate, up-to-date information about insurance claim deadlines across different states and network types.
@@ -134,3 +135,6 @@ This tool provides information for reference purposes only. Always verify filing
 ## Support
 
 For issues or questions, please open an issue on the GitHub repository.
+=======
+# Timely-Filing-Limit-Assistant
+>>>>>>> 66c3774fffe288ed7fe1852331cb1493d41cf49f
